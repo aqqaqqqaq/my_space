@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>моя-страница</title>
+    <style>
+        /* Плеер в верхнем углу */
+        .top-player {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.8);
+            padding: 10px;
+            border: 1px solid #da0707;
+            border-radius: 5px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .top-player span {
+            font-size: 10px;
+            color: #da0707;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        audio {
+            width: 250px;
+            height: 30px;
+            accent-color: #da0707; /* Красные элементы управления */
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #131212;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            padding-top: 80px; /* Отступ сверху, чтобы контент не перекрывался плеером */
+        }
+        header {
+            background-color: #000000;
+            color: rgb(255, 2, 2);
+            padding: 10px 0;
+            text-align: center;
+        }
+        nav a {
+            color: rgb(243, 243, 243);
+            text-decoration: none;
+            margin: 0 15px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            background-color: rgb(0, 0, 0);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            display: flex; 
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap; 
+        }
+        .content-text {
+            flex: 1;
+            min-width: 250px;
+        }
+        h2 {
+            color: #da0707;
+            margin-top: 0;
+        }
+        ul {
+            list-style-type: square;
+        }
+        
+        section img {
+            max-width: 250px;
+            height: auto;
+            border-radius: 5px;
+            margin-left: 20px;
+            border: 1px solid #da0707;
+        }
+
+        #gallery {
+            display: block; 
+            padding: 10px;
+        }
+        #gallery img {
+            width: 100%;
+            max-width: 100%; 
+            height: 400px;
+            object-fit: cover; 
+            margin-left: 0; 
+            border: 1px solid #da0707;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-player">
+        <span>Now Playing: Boys Don't Cry (Sped Up)</span>
+        <audio controls>
+            <source src="boys_dont_cry_-_the_cure_sped_up.mp3" type="audio/mpeg">
+            Ваш браузер не поддерживает аудио.
+        </audio>
+    </div>
+
+    <h1>hello, my name is ???</h1>
+    <header>
+        <h1>что я люблю</h1>
+        <nav>
+            <a href="#music">Музыка</a> | 
+            <a href="#anime">Аниме</a> | 
+            <a href="#games">Игры</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <section id="music">
+        <div class="content-text">
+            <h2>Музыка</h2>
+            <p>fav grupp</p>
+            <ul>
+                <li>cupsize</li>
+                <li>ssshhhiiittt</li>
+                <li>синдром восьмиклассника</li>
+                <li>автостопом по фазе сна</li>
+                <li>lil peel</li>
+                <li>alex g</li>
+            </ul>
+        </div>
+        <img src="https://i.pinimg.com/736x/3e/f1/c5/3ef1c55a8324e5123d29a5ec4f5ae153.jpg" alt="2">
+    </section>
+
+    <hr>
+
+    <section id="anime">
+        <div class="content-text">
+            <h2>Аниме</h2>
+            <p>fav anime</p>
+            <ul>
+                <li><strong>welcome to the nhk</strong></li>
+                <li><strong>девочка покорившая время</strong></li>
+                <li><strong>унесенные призраками</strong></li>
+                <li><strong>евангелион</strong></li>
+                <li><strong>город в котором меня нет</strong></li>
+            </ul>
+        </div>
+        <img src="https://i.pinimg.com/736x/be/dc/08/bedc0892ee61d4c174ab3f8a0a67640a.jpg" alt="5">
+    </section>
+
+    <hr>
+
+    <section id="games">
+        <div class="content-text">
+            <h2>Игры</h2>
+            <p>fav games</p>
+            <ul> 
+                <li><strong>red dead redemption</strong></li>
+                <li><strong>detroit become human</strong></li>
+                <li><strong>dota2</strong></li>
+                <li><strong>hearts of iron 4</strong></li>
+            </ul>
+        </div>
+        <img src="https://i.pinimg.com/736x/f7/8c/ba/f78cba099b22807edf64f85145c71bd9.jpg" alt="4">
+    </section>
+
+    <hr>
+
+    <section id="gallery">
+        <img src="https://i.pinimg.com/originals/74/5e/fd/745efd20df0b726d3b0a607d70d1484d.gif" alt="main-image">
+    </section>
+    <footer>
+        <p>&copy; сделано 25 февраля 2026</p>
+    </footer>
+
+</body>
+</html>
